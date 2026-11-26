@@ -1,0 +1,22 @@
+{
+  "name": "SMP INNOVATIONS",
+  "short_name": "SMP",
+  "description": "Creative design, printing and digital solutions in Coimbatore.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "images/brand/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

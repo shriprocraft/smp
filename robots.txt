@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+Disallow: /_previous-design/
+
+# SITE_URL: replace https://www.example.com with the production domain
+Sitemap: https://www.example.com/sitemap.xml
